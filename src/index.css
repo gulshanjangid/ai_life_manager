@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette colors to support the premium dark Digital Curator theme */
+  --color-background: #0c0e12;
+  --color-surface-container-low: #111318;
+  --color-surface-container: #171a1f;
+  --color-surface-container-high: #1d2025;
+  --color-surface-container-highest: #23262c;
+  --color-surface-bright: #292c32;
+  --color-on-background: #f6f6fc;
+  --color-on-surface-variant: #aaabb0;
+  
+  --color-primary: #b6a0ff;
+  --color-primary-dim: #7e51ff;
+  --color-secondary: #00e3fd;
+  --color-secondary-dim: #00d4ec;
+  --color-tertiary: #ff96bb;
+  --color-tertiary-dim: #ee77a3;
+  --color-error: #ff6e84;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}

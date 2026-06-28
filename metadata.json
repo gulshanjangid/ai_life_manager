@@ -1,0 +1,6 @@
+{
+  "name": "Digital Curator",
+  "description": "An AI-driven smart lifestyle planner, habit tracker, study planner, and finance orchestrator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
